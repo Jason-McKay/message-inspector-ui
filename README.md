@@ -93,3 +93,13 @@ Both commands run on every push/PR in CI
 More detail — the gotchas, the response contract, and why several things are the way they
 are — is in [`CLAUDE.md`](CLAUDE.md) and the backend's
 [Architecture Decision Records](https://github.com/Jason-McKay/message-inspector/tree/master/docs/adr).
+
+## Messaging suite
+
+This UI is one of five repositories in the messaging suite:
+
+- [`notification-platform`](https://github.com/Jason-McKay/notification-platform) — Event-driven notification backend (Spring Boot, Kafka, Redis, MySQL, Prometheus/Grafana)
+- [`notification-dashboard-ui`](https://github.com/Jason-McKay/notification-dashboard-ui) — Angular dashboard for monitoring and replaying notifications
+- [`message-inspector`](https://github.com/Jason-McKay/message-inspector) — Kafka/Redis message inspection service with an MCP server
+- [`message-inspector-ui`](https://github.com/Jason-McKay/message-inspector-ui) — Angular UI for browsing, filtering, and replaying messages *(this repo)*
+- [`messaging-triage-assistant`](https://github.com/Jason-McKay/messaging-triage-assistant) — Read-only Spring AI + Ollama + MCP assistant that explains failed messages across both backends
