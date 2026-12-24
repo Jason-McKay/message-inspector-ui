@@ -91,7 +91,9 @@ Both commands run on every push/PR in CI
   produces `%253A`, which the backend's servlet container rejects with a 400.
 
 More detail — the gotchas, the response contract, and why several things are the way they
-are — is in [`CLAUDE.md`](CLAUDE.md) and the backend's
+are — is in [`CLAUDE.md`](CLAUDE.md), [`docs/architecture.md`](docs/architecture.md),
+[`docs/gotchas.md`](docs/gotchas.md), this repo's
+[Architecture Decision Records](docs/adr/), and the backend's
 [Architecture Decision Records](https://github.com/Jason-McKay/message-inspector/tree/master/docs/adr).
 
 ## Messaging suite

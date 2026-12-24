@@ -4,6 +4,10 @@ Moved out of `CLAUDE.md` on 2026-10-31, word for word, so it no longer loads int
 session. `CLAUDE.md` keeps each rule as a line or two and points here for the reason. Where the
 text below says "this file", it means `CLAUDE.md` as it stood when the passage was written.
 
+The decisions behind this page — NgModule and Eager change detection, the selected-queue
+service, the session token, absolute backend URLs, the mock server, the test suite, and
+Bootstrap from source — are recorded in [`docs/adr/`](adr/).
+
 **Change detection is zone-based and Eager, deliberately.** `main.ts` bootstraps through
 `platformBrowser()` with `provideZoneChangeDetection()`, and zone.js is still loaded. Every
 component declares `changeDetection: ChangeDetectionStrategy.Eager` because Angular 22 made
